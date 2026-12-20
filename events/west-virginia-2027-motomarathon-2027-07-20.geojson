@@ -1,0 +1,180 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.9938798,
+     38.402974799999996
+    ]
+   },
+   "properties": {
+    "kind": "event",
+    "slug": "west-virginia-2027-motomarathon-2027-07-20",
+    "name": "West Virginia 2027 Motomarathon",
+    "type": "rally",
+    "typeLabel": "Rally",
+    "region": "Potomac Highlands",
+    "date": "2027-07-20T21:00:00.000Z",
+    "endDate": "2027-07-24T12:00:00.000Z",
+    "locationName": "Snowshoe Mountain",
+    "status": "Free",
+    "url": "/events/west-virginia-2027-motomarathon-2027-07-20",
+    "link": "https://www.motomarathon.com/",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.402974799999996,-79.9938798"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.9938798,
+     38.402974799999996
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "snowshoe-mountain",
+    "name": "Snowshoe Mountain",
+    "category": "Lodging",
+    "type": "lodging",
+    "lane": "lodging",
+    "laneLabel": "Lodging",
+    "short": "Four-season mountain resort on Cheat Mountain, with summer lodging, dining and events off US-219.",
+    "region": "Potomac Highlands",
+    "county": "Pocahontas",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 0.0,
+    "url": "/directory/snowshoe-mountain",
+    "website": "https://www.snowshoemtn.com/",
+    "tel": "tel:+18774414386",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.402974799999996,-79.9938798"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.92212169999999,
+     38.3928472
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "slabtown-campground",
+    "name": "Slabtown Campground",
+    "category": "Campground",
+    "type": "camping",
+    "lane": "camping",
+    "laneLabel": "Camping",
+    "short": "New 100-site campground at Cass Scenic Railroad State Park, on the Greenbrier River and rail trail.",
+    "region": "Potomac Highlands",
+    "county": "Pocahontas",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 3.94,
+    "url": "/directory/slabtown-campground",
+    "website": "https://wvstateparks.com/",
+    "tel": "tel:+13044564300",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.3928472,-79.92212169999999"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.91614978740662,
+     38.3968690675698
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "cass-scenic-railroad-state-park",
+    "name": "Cass Scenic Railroad State Park",
+    "category": "Attraction",
+    "type": "park",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "Ride a historic Shay steam locomotive up to Bald Knob through a preserved logging-town state park near Snowshoe.",
+    "region": "Potomac Highlands",
+    "county": "Pocahontas",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 4.22,
+    "url": "/directory/cass-scenic-railroad-state-park",
+    "website": "https://wvstateparks.com/parks/cass-scenic-railroad-state-park/",
+    "tel": "tel:+13044564300",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.3968690675698,-79.91614978740662"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.12264,
+     38.409451
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "elk-river-inn-and-cabins",
+    "name": "Elk River Inn & Cabins",
+    "category": "Lodging",
+    "type": "lodging",
+    "lane": "lodging",
+    "laneLabel": "Lodging",
+    "short": "Inn, cabins and restaurant on the Elk River headwaters off US-219 at Slaty Fork, below Snowshoe.",
+    "region": "Potomac Highlands",
+    "county": "Pocahontas",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 6.97,
+    "url": "/directory/elk-river-inn-and-cabins",
+    "website": "http://www.elkriverwv.com/",
+    "tel": "tel:+13045723771",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.409451,-80.12264"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.050517,
+     38.5017403
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "mingo-saloon-lodge",
+    "name": "Mingo Saloon & Lodge",
+    "category": "Lodging",
+    "type": "lodging",
+    "lane": "lodging",
+    "laneLabel": "Lodging",
+    "short": "Biker-friendly Irish inn, restaurant, and pub on US-219 near Snowshoe — a longtime motorcycle-tour overnight stop.",
+    "region": "Potomac Highlands",
+    "county": "Randolph",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 7.47,
+    "url": "/directory/mingo-saloon-lodge",
+    "website": "https://themingosaloonandlodge.com",
+    "tel": "tel:+13043396917",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.5017403,-80.050517"
+   }
+  }
+ ]
+}

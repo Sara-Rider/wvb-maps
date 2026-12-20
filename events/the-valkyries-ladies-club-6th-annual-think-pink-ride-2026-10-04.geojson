@@ -31,6 +31,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -81.561078,
+     38.3154648
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "franks-pizza-charleston",
+    "name": "Frank's Pizza Charleston",
+    "category": "Restaurant",
+    "type": "food",
+    "lane": "food",
+    "laneLabel": "Food & Drink",
+    "short": "Charleston outpost of Montgomery's Frank's Pizza, on Kanawha Boulevard by the river.",
+    "region": "Metro Valley",
+    "county": "Kanawha",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 2.24,
+    "url": "/directory/franks-pizza-charleston",
+    "website": null,
+    "tel": "tel:+13049262396",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.3154648,-81.561078"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -81.6336046,
      38.3494605
     ]

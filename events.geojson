@@ -11,6 +11,102 @@
     ]
    },
    "properties": {
+    "slug": "chill-and-cook-off-frosty-toes-ride-2027-01-24",
+    "name": "Chill and Cook-Off & Frosty Toes Ride",
+    "type": "group-ride",
+    "typeLabel": "Group Ride",
+    "region": "Mountaineer Country",
+    "date": "2027-01-24T16:00:00.000Z",
+    "endDate": "2027-01-24T12:00:00.000Z",
+    "locationName": "Triple S Harley-Davidson",
+    "status": "Free",
+    "url": "/events/chill-and-cook-off-frosty-toes-ride-2027-01-24",
+    "link": "https://www.facebook.com/events/2212020376413655/",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=39.659287522148944,-80.01393577444946"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.9938798,
+     38.402974799999996
+    ]
+   },
+   "properties": {
+    "slug": "west-virginia-2027-motomarathon-2027-07-20",
+    "name": "West Virginia 2027 Motomarathon",
+    "type": "rally",
+    "typeLabel": "Rally",
+    "region": "Potomac Highlands",
+    "date": "2027-07-20T21:00:00.000Z",
+    "endDate": "2027-07-24T12:00:00.000Z",
+    "locationName": "Snowshoe Mountain",
+    "status": "Free",
+    "url": "/events/west-virginia-2027-motomarathon-2027-07-20",
+    "link": "https://www.motomarathon.com/",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.402974799999996,-79.9938798"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.443743,
+     37.802078
+    ]
+   },
+   "properties": {
+    "slug": "12-hours-of-southern-west-virginia-2027-04-23",
+    "name": "12 Hours of Southern West Virginia",
+    "type": "race",
+    "typeLabel": "Race",
+    "region": "New River-Greenbrier Valley",
+    "date": "2027-04-23T22:00:00.000Z",
+    "endDate": "2027-04-25T12:00:00.000Z",
+    "locationName": "The Asylum Lewisburg",
+    "status": "Free",
+    "url": "/events/12-hours-of-southern-west-virginia-2027-04-23",
+    "link": "https://backroadsofappalachia.org/events/12-hours-of-southern-west-virginia",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=37.802078,-80.443743"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.01393577444946,
+     39.659287522148944
+    ]
+   },
+   "properties": {
+    "slug": "triple-s-harley-davidson-blood-drive-2026-12-24",
+    "name": "Triple S Harley-Davidson Blood Drive",
+    "type": "charity-ride",
+    "typeLabel": "Charity Ride",
+    "region": "Mountaineer Country",
+    "date": "2026-12-24T14:30:00.000Z",
+    "endDate": "2026-12-24T12:00:00.000Z",
+    "locationName": "Triple S Harley-Davidson",
+    "status": "Free",
+    "url": "/events/triple-s-harley-davidson-blood-drive-2026-12-24",
+    "link": "https://www.facebook.com/events/1185582453905979/",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=39.659287522148944,-80.01393577444946"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.01393577444946,
+     39.659287522148944
+    ]
+   },
+   "properties": {
     "slug": "santa-the-grinch-ride-in-2026-12-13",
     "name": "Santa & The Grinch Ride In",
     "type": "other",
