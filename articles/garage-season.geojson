@@ -1,0 +1,10 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "story": "garage-season",
+  "mode": "none",
+  "routes": [],
+  "nearbyFallback": false
+ },
+ "features": []
+}
