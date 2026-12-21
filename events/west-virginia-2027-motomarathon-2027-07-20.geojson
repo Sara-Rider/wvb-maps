@@ -61,6 +61,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -79.9953024,
+     38.4117967
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "almost-heaven-swing-snowshoe-mountain",
+    "name": "Almost Heaven Swing - Snowshoe Mountain",
+    "category": "Attraction",
+    "type": "swing",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "Atop the Skidder slope by the lift terminal at Snowshoe Mountain; short walk from the Village.",
+    "region": "Potomac Highlands",
+    "county": "Pocahontas",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 0.61,
+    "url": "/directory/almost-heaven-swing-snowshoe-mountain",
+    "website": null,
+    "tel": null,
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.4117967,-79.9953024"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -79.92212169999999,
      38.3928472
     ]

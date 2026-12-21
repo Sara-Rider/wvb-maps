@@ -55,6 +55,36 @@
     "tel": "tel:+13042439300",
     "maps": "https://www.google.com/maps/dir/?api=1&destination=40.0640359,-80.5920605"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.6662757,
+     40.0999395
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "almost-heaven-swing-oglebay-park-resort",
+    "name": "Almost Heaven Swing - Oglebay Park Resort",
+    "category": "Attraction",
+    "type": "swing",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "Near the stag statue at Oglebay Park, 0.2 miles past the Good Zoo stoplight.",
+    "region": "Northern Panhandle",
+    "county": "Ohio",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 4.71,
+    "url": "/directory/almost-heaven-swing-oglebay-park-resort",
+    "website": null,
+    "tel": null,
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=40.0999395,-80.6662757"
+   }
   }
  ]
 }

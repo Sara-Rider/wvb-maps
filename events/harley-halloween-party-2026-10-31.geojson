@@ -55,6 +55,66 @@
     "tel": "tel:+13043248116",
     "maps": "https://www.google.com/maps/dir/?api=1&destination=37.2580386,-81.2190507"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.18457778835902,
+     37.2548665646682
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "almost-heaven-swing-east-river-mountain-overlook",
+    "name": "Almost Heaven Swing - East River Mountain Overlook",
+    "category": "Attraction",
+    "type": "swing",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "Just outside the lot at the East River Mountain Overlook above Bluefield; one of the easiest swings to reach.",
+    "region": "New River-Greenbrier Valley",
+    "county": "Mercer",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 1.87,
+    "url": "/directory/almost-heaven-swing-east-river-mountain-overlook",
+    "website": null,
+    "tel": null,
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=37.2548665646682,-81.18457778835902"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.2609542,
+     37.302242299999996
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "black-owl-hollow",
+    "name": "Black Owl Hollow",
+    "category": "Lodging",
+    "type": "lodging",
+    "lane": "lodging",
+    "laneLabel": "Lodging",
+    "short": "Cabins, glamping domes and RV hookups near Bluefield, built for Pocahontas Trail riders.",
+    "region": "New River-Greenbrier Valley",
+    "county": "Mercer",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 3.8,
+    "url": "/directory/black-owl-hollow",
+    "website": "https://blackowlhollow.com/",
+    "tel": "tel:+13049106547",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=37.302242299999996,-81.2609542"
+   }
   }
  ]
 }

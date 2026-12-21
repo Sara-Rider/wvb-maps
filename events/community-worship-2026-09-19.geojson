@@ -31,6 +31,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -81.34372783247109,
+     38.77164283667334
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "almost-heaven-swing-charles-fork-lake",
+    "name": "Almost Heaven Swing - Charles Fork Lake",
+    "category": "Attraction",
+    "type": "swing",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "Above Charles Fork Lake near Spencer; a gentle slope up from the lot off Charles Fork Road.",
+    "region": "Mid-Ohio Valley",
+    "county": "Roane",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 0.03,
+    "url": "/directory/almost-heaven-swing-charles-fork-lake",
+    "website": null,
+    "tel": null,
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.77164283667334,-81.34372783247109"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -81.3499132,
      38.8017616
     ]

@@ -31,6 +31,66 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -81.6127302,
+     38.335739
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "almost-heaven-swing-west-virginia-state-capitol",
+    "name": "Almost Heaven Swing - West Virginia State Capitol",
+    "category": "Attraction",
+    "type": "swing",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "Right outside the West Virginia State Capitol, facing Kanawha Boulevard and the river.",
+    "region": "Metro Valley",
+    "county": "Kanawha",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 0.91,
+    "url": "/directory/almost-heaven-swing-west-virginia-state-capitol",
+    "website": null,
+    "tel": null,
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.335739,-81.6127302"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.6170424,
+     38.334145
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "almost-heaven-swing-university-of-charleston",
+    "name": "Almost Heaven Swing - University of Charleston",
+    "category": "Attraction",
+    "type": "swing",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "On the University of Charleston riverfront; park in the University lot and walk toward the boathouse.",
+    "region": "Metro Valley",
+    "county": "Kanawha",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 1.04,
+    "url": "/directory/almost-heaven-swing-university-of-charleston",
+    "website": null,
+    "tel": null,
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.334145,-81.6170424"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -81.561078,
      38.3154648
     ]

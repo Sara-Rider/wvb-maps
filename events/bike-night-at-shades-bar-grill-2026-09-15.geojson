@@ -55,6 +55,36 @@
     "tel": null,
     "maps": "https://www.google.com/maps/dir/?api=1&destination=38.934396199999995,-80.8381789"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.8553969,
+     38.882616500000005
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "almost-heaven-swing-cedar-creek-state-park",
+    "name": "Almost Heaven Swing - Cedar Creek State Park",
+    "category": "Attraction",
+    "type": "swing",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "Beside the park office at Cedar Creek State Park, overlooking the fishing ponds.",
+    "region": "Mountain Lakes",
+    "county": "Gilmer",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 3.69,
+    "url": "/directory/almost-heaven-swing-cedar-creek-state-park",
+    "website": null,
+    "tel": null,
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.882616500000005,-80.8553969"
+   }
   }
  ]
 }

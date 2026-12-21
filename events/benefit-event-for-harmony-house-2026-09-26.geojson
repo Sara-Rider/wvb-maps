@@ -151,6 +151,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -82.39592043063935,
+     38.42214617719164
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "almost-heaven-swing-rotary-park",
+    "name": "Almost Heaven Swing - Rotary Park",
+    "category": "Attraction",
+    "type": "swing",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "Overlook swing in Huntington's Rotary Park; a 5-10 minute walk on a paved, accessible trail.",
+    "region": "Metro Valley",
+    "county": "Cabell",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 3.01,
+    "url": "/directory/almost-heaven-swing-rotary-park",
+    "website": null,
+    "tel": null,
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.42214617719164,-82.39592043063935"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -82.36171519814414,
      38.41235985391399
     ]
