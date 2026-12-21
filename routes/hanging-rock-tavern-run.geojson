@@ -28080,6 +28080,37 @@
     "tel": "tel:+13049694303",
     "maps": "https://www.google.com/maps/dir/?api=1&destination=37.7510998,-80.61573899999999"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.35359989999999,
+     37.7525066
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "greenbrier-state-forest",
+    "name": "Greenbrier State Forest",
+    "category": "Campground",
+    "type": "camping",
+    "lane": "camping",
+    "laneLabel": "Camping",
+    "short": "State forest campground and cabins off I-64 near White Sulphur Springs, reached through a one-lane tunnel.",
+    "region": "New River-Greenbrier Valley",
+    "county": "Greenbrier",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "offRouteMiles": 1.38,
+    "routeMile": 157.51,
+    "url": "/directory/greenbrier-state-forest",
+    "website": "https://wvstateparks.com/park/greenbrier-state-forest/",
+    "tel": "tel:+13045361944",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=37.7525066,-80.35359989999999"
+   }
   }
  ]
 }
