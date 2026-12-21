@@ -109,11 +109,11 @@ def region_map():
 
 
 def option_maps():
-    """Return {optionId: name} maps for business-category and attraction-type,
+    """Return {optionId: name} maps for business-category, attraction-type and walk-in,
     read from the live collection schema so new options are handled automatically."""
     r = requests.get(f"{API}/collections/{COLLECTION_ID}", headers=HDRS, timeout=30)
     r.raise_for_status()
-    cat, atype = {}, {}
+    cat, atype, walkin = {}, {}, {}
     for field in r.json().get("fields", []):
         options = (field.get("validations") or {}).get("options")
         if not options:
@@ -122,11 +122,18 @@ def option_maps():
             target = cat
         elif field["slug"] == "attraction-type":
             target = atype
+        elif field["slug"] == "walk-in":
+            target = walkin
         else:
             continue
         for opt in options:
             target[opt["id"]] = opt["name"]
-    return cat, atype
+    return cat, atype, walkin
+
+
+# Walk-in option name -> the token the directory map filters on (embeds/directory-index-map-v7.js).
+WALKIN_TOKEN = {"at the parking lot": "parking-lot", "short walk": "short-walk",
+                "hike": "hike", "off-road only": "off-road"}
 
 
 def fetch_live_items():
@@ -149,7 +156,7 @@ def fetch_live_items():
 
 
 def build():
-    cat_map, atype_map = option_maps()
+    cat_map, atype_map, walkin_map = option_maps()
     reg_map = region_map()
     items = fetch_live_items()
 
@@ -198,6 +205,7 @@ def build():
                 "certified": bool(fd.get("certified")),
                 "url": f"/directory/{slug}",
                 "maps": maps,
+                "walkin": WALKIN_TOKEN.get((walkin_map.get(fd.get("walk-in")) or "").strip().lower(), ""),
             },
         })
 
