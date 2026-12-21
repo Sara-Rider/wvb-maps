@@ -6,9 +6,975 @@
     "contract": "pin data contract v2 — keyed on slug; `type` is the canonical renderer glyph token",
     "join_key": "slug",
     "coordinate_order": "[longitude, latitude]",
-    "count": 167
+    "count": 209
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-petersburg",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1232362,
+          38.9895454
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-petersburg",
+        "name": "Almost Heaven Swing - Petersburg",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Potomac Highlands",
+        "county": "Grant",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-petersburg",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.9895454,-79.1232362",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-wetzel-county-4-h-campground-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.84587473243437,
+          39.6232630782247
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-wetzel-county-4-h-campground-trail",
+        "name": "Almost Heaven Swing - Wetzel County 4-H Campground Trail",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Northern Panhandle",
+        "county": "Wetzel",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-wetzel-county-4-h-campground-trail",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.6232630782247,-80.84587473243437",
+        "walkin": "hike"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-cedar-lakes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6868798,
+          38.79373
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-cedar-lakes",
+        "name": "Almost Heaven Swing - Cedar Lakes",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mid-Ohio Valley",
+        "county": "Jackson",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-cedar-lakes",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.79373,-81.6868798",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-lake-stephens",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3103774,
+          37.781487
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-lake-stephens",
+        "name": "Almost Heaven Swing - Lake Stephens",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "New River-Greenbrier Valley",
+        "county": "Raleigh",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-lake-stephens",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=37.781487,-81.3103774",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "black-owl-hollow",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2609542,
+          37.302242299999996
+        ]
+      },
+      "properties": {
+        "slug": "black-owl-hollow",
+        "name": "Black Owl Hollow",
+        "category": "Lodging",
+        "type": "lodging",
+        "region": "New River-Greenbrier Valley",
+        "county": "Mercer",
+        "certified": false,
+        "url": "/directory/black-owl-hollow",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=37.302242299999996,-81.2609542",
+        "walkin": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-sportsmans-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4063767343053,
+          39.066403042527774
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-sportsmans-park",
+        "name": "Almost Heaven Swing - Sportsman's Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mid-Ohio Valley",
+        "county": "Wirt",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-sportsmans-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.066403042527774,-81.4063767343053",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-pleasants-county-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.19743849999999,
+          39.3938279
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-pleasants-county-park",
+        "name": "Almost Heaven Swing - Pleasants County Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mid-Ohio Valley",
+        "county": "Pleasants",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-pleasants-county-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.3938279,-81.19743849999999",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "audra-state-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.06603510362456,
+          39.03979816856757
+        ]
+      },
+      "properties": {
+        "slug": "audra-state-park",
+        "name": "Audra State Park",
+        "category": "Attraction",
+        "type": "park",
+        "region": "Mountaineer Country",
+        "county": "Barbour",
+        "certified": false,
+        "url": "/directory/audra-state-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.03979816856757,-80.06603510362456",
+        "walkin": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-poor-house-farm-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.03908823244144,
+          39.459291891799346
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-poor-house-farm-park",
+        "name": "Almost Heaven Swing - Poor House Farm Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Eastern Panhandle",
+        "county": "Berkeley",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-poor-house-farm-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.459291891799346,-78.03908823244144",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-tater-hill-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.38410429999999,
+          37.5825159
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-tater-hill-overlook",
+        "name": "Almost Heaven Swing - Tater Hill Overlook",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Hatfield-McCoy Mountains",
+        "county": "Wyoming",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-tater-hill-overlook",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=37.5825159,-81.38410429999999",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-wellsburg-wharf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.61419959999999,
+          40.269183999999996
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-wellsburg-wharf",
+        "name": "Almost Heaven Swing - Wellsburg Wharf",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Northern Panhandle",
+        "county": "Brooke",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-wellsburg-wharf",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=40.269183999999996,-80.61419959999999",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-philippi-covered-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.04359190000001,
+          39.152323599999995
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-philippi-covered-bridge",
+        "name": "Almost Heaven Swing - Philippi Covered Bridge",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mountaineer Country",
+        "county": "Barbour",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-philippi-covered-bridge",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.152323599999995,-80.04359190000001",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-rail-explorers-depot",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06794387296728,
+          38.455702521218186
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-rail-explorers-depot",
+        "name": "Almost Heaven Swing - Rail Explorers Depot",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mountain Lakes",
+        "county": "Clay",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-rail-explorers-depot",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.455702521218186,-81.06794387296728",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-west-virginia-state-capitol",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6127302,
+          38.335739
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-west-virginia-state-capitol",
+        "name": "Almost Heaven Swing - West Virginia State Capitol",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Metro Valley",
+        "county": "Kanawha",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-west-virginia-state-capitol",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.335739,-81.6127302",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-miracle-mountain-wilderness-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5258496,
+          37.307446299999995
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-miracle-mountain-wilderness-park",
+        "name": "Almost Heaven Swing - Miracle Mountain Wilderness Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "New River-Greenbrier Valley",
+        "county": "McDowell",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-miracle-mountain-wilderness-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=37.307446299999995,-81.5258496",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-university-of-charleston",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6170424,
+          38.334145
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-university-of-charleston",
+        "name": "Almost Heaven Swing - University of Charleston",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Metro Valley",
+        "county": "Kanawha",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-university-of-charleston",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.334145,-81.6170424",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-charles-fork-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.34372783247109,
+          38.77164283667334
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-charles-fork-lake",
+        "name": "Almost Heaven Swing - Charles Fork Lake",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mid-Ohio Valley",
+        "county": "Roane",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-charles-fork-lake",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.77164283667334,-81.34372783247109",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-4-h-camp-pioneer",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.85094620000001,
+          38.8215809
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-4-h-camp-pioneer",
+        "name": "Almost Heaven Swing - 4-H Camp Pioneer",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Potomac Highlands",
+        "county": "Randolph",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-4-h-camp-pioneer",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.8215809,-79.85094620000001",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-cedar-creek-state-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8553969,
+          38.882616500000005
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-cedar-creek-state-park",
+        "name": "Almost Heaven Swing - Cedar Creek State Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mountain Lakes",
+        "county": "Gilmer",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-cedar-creek-state-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.882616500000005,-80.8553969",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-the-resort-at-glade-springs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0958969,
+          37.724585999999995
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-the-resort-at-glade-springs",
+        "name": "Almost Heaven Swing - The Resort at Glade Springs",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "New River-Greenbrier Valley",
+        "county": "Raleigh",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-the-resort-at-glade-springs",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=37.724585999999995,-81.0958969",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-east-river-mountain-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.18457778835902,
+          37.2548665646682
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-east-river-mountain-overlook",
+        "name": "Almost Heaven Swing - East River Mountain Overlook",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "New River-Greenbrier Valley",
+        "county": "Mercer",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-east-river-mountain-overlook",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=37.2548665646682,-81.18457778835902",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-moncove-lake-state-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.3544387,
+          37.6174326
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-moncove-lake-state-park",
+        "name": "Almost Heaven Swing - Moncove Lake State Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "New River-Greenbrier Valley",
+        "county": "Monroe",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-moncove-lake-state-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=37.6174326,-80.3544387",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-rotary-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.39592043063935,
+          38.42214617719164
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-rotary-park",
+        "name": "Almost Heaven Swing - Rotary Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Metro Valley",
+        "county": "Cabell",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-rotary-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.42214617719164,-82.39592043063935",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-gassaway-depot",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7764718,
+          38.6711896
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-gassaway-depot",
+        "name": "Almost Heaven Swing - Gassaway Depot",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mountain Lakes",
+        "county": "Braxton",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-gassaway-depot",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.6711896,-80.7764718",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-coopers-rock-state-forest",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8154787,
+          39.637498900000004
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-coopers-rock-state-forest",
+        "name": "Almost Heaven Swing - Coopers Rock State Forest",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mountaineer Country",
+        "county": "Monongalia",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-coopers-rock-state-forest",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.637498900000004,-79.8154787",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-big-ditch-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.56996737481644,
+          38.40769244537003
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-big-ditch-lake",
+        "name": "Almost Heaven Swing - Big Ditch Lake",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mountain Lakes",
+        "county": "Webster",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-big-ditch-lake",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.40769244537003,-80.56996737481644",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "happy-valley-hideaway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41867239999999,
+          39.1020332
+        ]
+      },
+      "properties": {
+        "slug": "happy-valley-hideaway",
+        "name": "Happy Valley Hideaway",
+        "category": "Lodging",
+        "type": "lodging",
+        "region": "Potomac Highlands",
+        "county": "Tucker",
+        "certified": false,
+        "url": "/directory/happy-valley-hideaway",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.1020332,-79.41867239999999",
+        "walkin": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-valley-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9969582,
+          38.4446693
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-valley-park",
+        "name": "Almost Heaven Swing - Valley Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Metro Valley",
+        "county": "Putnam",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-valley-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.4446693,-81.9969582",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-wheeling-heritage-port",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7248341,
+          40.065945899999996
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-wheeling-heritage-port",
+        "name": "Almost Heaven Swing - Wheeling Heritage Port",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Northern Panhandle",
+        "county": "Ohio",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-wheeling-heritage-port",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=40.065945899999996,-80.7248341",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-bruceton-dam",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.63949699999999,
+          39.65906
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-bruceton-dam",
+        "name": "Almost Heaven Swing - Bruceton Dam",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mountaineer Country",
+        "county": "Preston",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-bruceton-dam",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.65906,-79.63949699999999",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-oglebay-park-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.6662757,
+          40.0999395
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-oglebay-park-resort",
+        "name": "Almost Heaven Swing - Oglebay Park Resort",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Northern Panhandle",
+        "county": "Ohio",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-oglebay-park-resort",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=40.0999395,-80.6662757",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-mason-dixon-historical-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.11312749999999,
+          39.7210846
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-mason-dixon-historical-park",
+        "name": "Almost Heaven Swing - Mason-Dixon Historical Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mountaineer Country",
+        "county": "Monongalia",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-mason-dixon-historical-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.7210846,-80.11312749999999",
+        "walkin": "hike"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-the-1982-foundation",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.09388103246522,
+          38.92137849728097
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-the-1982-foundation",
+        "name": "Almost Heaven Swing - The 1982 Foundation",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mid-Ohio Valley",
+        "county": "Calhoun",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-the-1982-foundation",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.92137849728097,-81.09388103246522",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-tamarack-marketplace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.21695869999999,
+          37.8023196
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-tamarack-marketplace",
+        "name": "Almost Heaven Swing - Tamarack Marketplace",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "New River-Greenbrier Valley",
+        "county": "Raleigh",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-tamarack-marketplace",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=37.8023196,-81.21695869999999",
+        "walkin": "parking-lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cranberry-glades-botanical-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.26619927482507,
+          38.204494234015876
+        ]
+      },
+      "properties": {
+        "slug": "cranberry-glades-botanical-area",
+        "name": "Cranberry Glades Botanical Area",
+        "category": "Attraction",
+        "type": "park",
+        "region": "Potomac Highlands",
+        "county": "Pocahontas",
+        "certified": false,
+        "url": "/directory/cranberry-glades-botanical-area",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.204494234015876,-80.26619927482507",
+        "walkin": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mothman-statue",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.13852179999999,
+          38.8425674
+        ]
+      },
+      "properties": {
+        "slug": "mothman-statue",
+        "name": "Mothman Statue",
+        "category": "Attraction",
+        "type": "monument",
+        "region": "Metro Valley",
+        "county": "Mason",
+        "certified": false,
+        "url": "/directory/mothman-statue",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.8425674,-82.13852179999999",
+        "walkin": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-shepherdstown",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.79970879999999,
+          39.43291910000001
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-shepherdstown",
+        "name": "Almost Heaven Swing - Shepherdstown",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Eastern Panhandle",
+        "county": "Jefferson",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-shepherdstown",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.43291910000001,-77.79970879999999",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-doddridge-county-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7362931,
+          39.272917
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-doddridge-county-park",
+        "name": "Almost Heaven Swing - Doddridge County Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Mountaineer Country",
+        "county": "Doddridge",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-doddridge-county-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.272917,-80.7362931",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-beech-fork-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4160195153032,
+          38.30671540802422
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-beech-fork-lake",
+        "name": "Almost Heaven Swing - Beech Fork Lake",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Hatfield-McCoy Mountains",
+        "county": "Wayne",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-beech-fork-lake",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.30671540802422,-82.4160195153032",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-grand-vue-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7307084,
+          39.9362657
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-grand-vue-park",
+        "name": "Almost Heaven Swing - Grand Vue Park",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Northern Panhandle",
+        "county": "Marshall",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-grand-vue-park",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=39.9362657,-80.7307084",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-snowshoe-mountain",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9953024,
+          38.4117967
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-snowshoe-mountain",
+        "name": "Almost Heaven Swing - Snowshoe Mountain",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Potomac Highlands",
+        "county": "Pocahontas",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-snowshoe-mountain",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.4117967,-79.9953024",
+        "walkin": "short-walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "almost-heaven-swing-drawdy-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.688960474828,
+          38.13395390739721
+        ]
+      },
+      "properties": {
+        "slug": "almost-heaven-swing-drawdy-falls",
+        "name": "Almost Heaven Swing - Drawdy Falls",
+        "category": "Attraction",
+        "type": "swing",
+        "region": "Hatfield-McCoy Mountains",
+        "county": "Boone",
+        "certified": false,
+        "url": "/directory/almost-heaven-swing-drawdy-falls",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=38.13395390739721,-81.688960474828",
+        "walkin": "parking-lot"
+      }
+    },
     {
       "type": "Feature",
       "id": "greenbrier-state-forest",
