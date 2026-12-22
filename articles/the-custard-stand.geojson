@@ -38,6 +38,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -80.56996737481644,
+     38.40769244537003
+    ]
+   },
+   "properties": {
+    "kind": "nearby",
+    "slug": "almost-heaven-swing-big-ditch-lake",
+    "name": "Almost Heaven Swing - Big Ditch Lake",
+    "category": "Attraction",
+    "type": "swing",
+    "lane": "attraction",
+    "laneLabel": "See & Do",
+    "short": "Lakeside swing in the Webster County backcountry; park in the south lot off Birch River Road, short walk.",
+    "region": "Mountain Lakes",
+    "county": "Webster",
+    "certified": false,
+    "featured": false,
+    "reserved": false,
+    "miles": 9.83,
+    "url": "/directory/almost-heaven-swing-big-ditch-lake",
+    "website": null,
+    "tel": null,
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.40769244537003,-80.56996737481644"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -80.1475138,
      38.534132299999996
     ]
@@ -151,36 +181,6 @@
     "website": "https://thehutte.com",
     "tel": "tel:+13049246435",
     "maps": "https://www.google.com/maps/dir/?api=1&destination=38.7059394,-80.2011881"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.050517,
-     38.5017403
-    ]
-   },
-   "properties": {
-    "kind": "nearby",
-    "slug": "mingo-saloon-lodge",
-    "name": "Mingo Saloon & Lodge",
-    "category": "Lodging",
-    "type": "lodging",
-    "lane": "lodging",
-    "laneLabel": "Lodging",
-    "short": "Biker-friendly Irish inn, restaurant, and pub on US-219 near Snowshoe — a longtime motorcycle-tour overnight stop.",
-    "region": "Potomac Highlands",
-    "county": "Randolph",
-    "certified": false,
-    "featured": false,
-    "reserved": false,
-    "miles": 19.63,
-    "url": "/directory/mingo-saloon-lodge",
-    "website": "https://themingosaloonandlodge.com",
-    "tel": "tel:+13043396917",
-    "maps": "https://www.google.com/maps/dir/?api=1&destination=38.5017403,-80.050517"
    }
   }
  ]
